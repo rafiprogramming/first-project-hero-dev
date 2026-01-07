@@ -1,0 +1,277 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    /* background-color: aqua; */
+    
+}
+
+
+.font-open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.logo h2{
+    font-size: 45px;
+    font-weight: 900;
+
+}
+.color-orange{
+    color: #FD6E0A;
+}
+.btn{
+    background-color: #FD6E0A;
+    border: none;
+    padding: 18px 36px;
+    color: white;
+    border-radius: 5px;
+    font-size: 20px;
+}
+.section-heading{
+    max-width: 827px;
+    text-align: center;
+}
+.section-heading h1{
+    font-size: 35px;
+    /* font-weight:827; */
+    color: #181818;
+    margin-bottom: 30px;
+}
+.section-heading p{
+    font-size: 17px;
+    margin-bottom: 30px;
+    line-height: 30px;
+    color: #757575;
+}
+.resume-section-heading h1{
+    /* max-width: 500px; */
+    text-align: center;
+    margin-bottom: 30px;
+    padding-left: 100px;
+}
+/* main style */
+header{
+    background-color: #FFF8F3;
+    background: url(../images/developer.png), url(../images/header_bg.png),#FFF8F3;
+    background-repeat: no-repeat;
+    background-position: top left, bottom right;
+    
+}
+nav .menu{
+    display: flex;
+    list-style: none;
+    gap: 51px;
+    align-items: center;
+}
+
+nav{
+    width: 71%;
+    max-width: 1140px;
+    /* border: 1px solid red; */
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 232px;
+}
+nav .menu a{
+    font-size: 20px;
+    color: #474747;
+    text-decoration: none;
+    
+}
+nav .menu a:hover{
+    background-color: #FD6E0A;
+}
+
+#banner{
+   
+    margin: 46px 43px 0 235px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#banner .banner-containt{
+    max-width: 500px;
+}
+#banner .banner-containt h2{
+    font-size: 45px;
+    font-weight: 600;
+    color: #474747;
+    margin-bottom: 5px;
+}
+#banner .banner-containt h1{
+    font-size: 60px;
+    font-weight: 700;
+    color: #181818;
+    margin-top: 20px;
+}
+#banner .banner-containt p{
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+#banner .banner-image img{
+    max-width: 585px;
+}
+#about,#skill, #resume{
+    padding-top: 130px;
+    /* text-align: center; */
+}
+#about .about-containar{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+    text-align: center;
+    background-color: #FFF8F3;
+    padding: 131px 156px 131px 156px;
+}
+#about .about-containar  .about-info{
+    display: flex;
+    justify-content: space-around;
+}
+.about-info .about-card p{
+     font-size: 20px;
+    line-height: 30px;
+    color: #757575;
+}
+.about-info .about-card h1{
+     font-size: 20px;
+    line-height: 30px;
+    color: #474747;
+}
+
+
+.skill-heading h1{
+    padding-top: 50px;
+    /* padding-bottom: 30px;
+    margin: 0 0 0 400px; */
+   font-size: 35px;
+   color: #181818;
+   text-align: center;
+
+}
+.skill-heading p{
+    padding-left: 100px;
+  margin-top: 30px;
+    font-weight: 400;
+    color: #757575;
+    text-align: center;
+}
+#skills .skill-containar{
+    width: 71%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+#skills .skill-containar .skill-box{
+    display: flex;
+    justify-content: space-between;
+    /* border-top: 200px; */
+    gap: 24px;
+}
+.skill-box .skill-card{
+    padding: 30px;
+    /* border: 1px solid orangered; */
+    box-shadow: 0 6px 50px 0 #0000002a;
+}
+.skill-box{
+    padding-top: 50px;
+}
+.skill-card img{
+    max-width: 44px;
+   margin-bottom: 30px;
+}
+.skill-card h1{
+    font-size: 20px;
+    color: #181818;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+.skill-card p{
+     font-size: 16px;
+    margin-bottom: 28px;
+    color: #757575;
+}
+.resume-containar{
+    display: flex;
+}
+.education{
+    padding: 30px 50px 0 230px;
+}
+.experience{
+    padding: 30px 277px 0 71px ;
+}
+.resume-titel{
+    padding-bottom: 30px;
+}
+.resume-card{
+    padding-bottom: 60px;
+}
+.resume-card .card-titel{
+    padding-bottom: 10px;
+    font-size: 20px;
+    color: #474747;
+    font-weight: bold;
+    }
+.resume-card .card-info{
+    padding-bottom: 20px;
+    font-size: 20px;
+    color: #757575;
+    font-weight: 600;
+    }
+.resume-card .card-text{
+      /* padding-bottom: 50px; */
+    font-size: 16px;
+    color: #757575;
+    font-weight: 400;
+}
+.text-center{
+    text-align: center;
+    padding-top: 50px;
+    /* padding-bottom: 113px; */
+}
+footer{
+    margin-top: 130px;
+    background-color: #FFF8F3;
+}
+#footer-containar{
+    display: flex;
+    max-width:71%; ;
+    margin: 0 auto;
+    gap: 117px;
+}
+.social{
+   padding-left: 100px;
+}
+#footer-containar .social h1{
+     /* text-align: center; */
+    padding-bottom: 20px;
+    padding-top: 130px;
+   
+    font-size: 35px;
+    color: #181818;
+    /* font-weight: 600; */
+    
+}
+#footer-containar .social p{
+    /* text-align: left; */
+    padding-right:150px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #474747;
+    
+}
+.icon{
+    max-width: 120px;
+    padding-top: 50px;
+    display: flex;
+    gap: 50px;
+   
+}
+#footer-containar .form h1{
+    font-size: 35px;
+    padding-top: 130px;
+    
+}
